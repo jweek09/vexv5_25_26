@@ -1,0 +1,7 @@
+{
+	"recommendations": [
+		"ms-python.python",
+		"VEXRobotics.vexcode",
+		"esbenp.prettier-vscode"
+	]
+}
